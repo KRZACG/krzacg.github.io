@@ -24,6 +24,7 @@
 - VLink 备用聚合入口：https://vlink.cc/krzacg
 - Notion 官方防走丢页：https://scandalous-radius-231.notion.site/K-KrzACG-368b5634ffdd8019835
 - GitHub 官方主页：https://github.com/KRZACG
+- Google Sites 官方发布页：https://sites.google.com/view/krzacg
 
 ## 安全与防假冒声明
 
